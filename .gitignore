@@ -1,0 +1,24 @@
+﻿# Secrets / credentials
+.env
+.env.*
+*.env
+
+# Generated data & outputs
+data/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local/generated results (may contain personal info)
+result.csv
+job *.pdf
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal files
+Resume.pdf
+links.txt
